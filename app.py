@@ -239,25 +239,24 @@ yes_no = {
 # ---------------------------------------------------------
 
 previous_grade_options = {
-    "A+ (Excellent)": 190,
-    "A (Very Good)": 170,
-    "B+ (Good)": 150,
-    "B (Above Average)": 130,
-    "C (Average)": 110,
-    "D (Below Average)": 90,
-    "F (Fail)": 40
+    "A+": 190,
+    "A": 170,
+    "B+": 150,
+    "B": 130,
+    "C": 110,
+    "D": 90,
+    "F": 40
 }
 
 semester_grade_options = {
-    "A+ (Excellent)": 19.0,
-    "A (Very Good)": 17.0,
-    "B+ (Good)": 15.0,
-    "B (Above Average)": 13.0,
-    "C (Average)": 11.0,
-    "D (Below Average)": 9.0,
-    "F (Fail)": 4.0
+    "A+": 19.0,
+    "A": 17.0,
+    "B+": 15.0,
+    "B": 13.0,
+    "C": 11.0,
+    "D": 9.0,
+    "F": 4.0
 }
-
 
 # ---------------------------------------------------------
 # PERSONAL AND ADMISSION OPTIONS
